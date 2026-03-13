@@ -163,6 +163,11 @@ After going through these examples you will understand:
 
 ## 📄 License
 
-This project is open for learning and reference. Feel free to use or adapt
-any example for your own Scala learning journey.
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+You are free to use, copy, modify, and distribute this code for any purpose
+(personal, educational, or commercial) as long as you include the original
+copyright notice.
 
